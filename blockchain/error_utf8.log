@@ -1,0 +1,67 @@
+﻿node.exe : [31m[1mAn 
+unexpected error 
+occurred:[22m[39m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+ :     NotSpecified: 
+([31m[1mAn     
+une...rred:[22m[39m:Str  
+  ing) [], RemoteException
+    + 
+FullyQualifiedErrorId :    
+ NativeCommandError
+ 
+
+TypeError: Class extends 
+value undefined is not a 
+constructor or null
+    at Object.<anonymous> (
+C:\Users\hp218\OneDrive\Des
+ktop\Community gradient fun
+ds\blockchain\node_modules\
+@nomicfoundation\hardhat-et
+hers\src\internal\errors.ts
+:3:41)
+    at Module._compile (nod
+e:internal/modules/cjs/load
+er:1761:14)
+    at Object..js (node:int
+ernal/modules/cjs/loader:18
+93:10)
+    at Module.load (node:in
+ternal/modules/cjs/loader:1
+481:32)
+    at Module._load (node:i
+nternal/modules/cjs/loader:
+1300:12)
+    at 
+TracingChannel.traceSync (n
+ode:diagnostics_channel:328
+:14)
+    at wrapModuleLoad (node
+:internal/modules/cjs/loade
+r:245:24)
+    at Module.require (node
+:internal/modules/cjs/loade
+r:1504:12)
+    at require (node:intern
+al/modules/helpers:152:16)
+    at Object.<anonymous> (
+C:\Users\hp218\OneDrive\Des
+ktop\Community gradient fun
+ds\blockchain\node_modules\
+@nomicfoundation\hardhat-et
+hers\src\internal\helpers.t
+s:10:1)
+
+If you think this is a bug 
+in Hardhat, please report 
+it here: https://hardhat.or
+g/report-bug

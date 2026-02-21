@@ -1,0 +1,77 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  address   String   @unique
+  role      String   @default("user")
+  createdAt DateTime @default(now())
+  
+  votes        Vote[]
+  transactions Transaction[]
+}
+
+model Project {
+  id          Int      @id @default(autoincrement())
+  name        String
+  budgetEth   Float
+  status      String   @default("Active")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  milestones  Milestone[]
+}
+
+model Milestone {
+  id        Int      @id @default(autoincrement())
+  projectId Int
+  title     String
+  status    String   @default("pending")
+  funds     String
+
+  project   Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+}
+
+model Issue {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String
+  location    String?
+  category    String   @default("General")
+  image       String?
+  status      String   @default("Active")
+  createdAt   DateTime @default(now())
+
+  votes       Vote[]
+}
+
+model Vote {
+  id        Int      @id @default(autoincrement())
+  issueId   Int
+  userId    String?
+  choice    String
+  createdAt DateTime @default(now())
+
+  issue     Issue    @relation(fields: [issueId], references: [id], onDelete: Cascade)
+  user      User?    @relation(fields: [userId], references: [id])
+}
+
+model Transaction {
+  id        String   @id @default(uuid())
+  type      String
+  refId     Int?
+  amountEth Float    @default(0)
+  timestamp DateTime @default(now())
+  userId    String?
+
+  user      User?    @relation(fields: [userId], references: [id])
+}

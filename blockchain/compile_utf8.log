@@ -1,0 +1,64 @@
+﻿node.exe : WARNING: You 
+are currently using 
+Node.js v24.13.0, which is 
+not supported by Hardhat. 
+This can lead to 
+unexpected behavior. See ht
+tps://hardhat.org/nodejs-ve
+rsions
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (WAR  
+  NING: You ar...nodejs-   
+ versions:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+
+Error HH801: Plugin @nomicf
+oundation/hardhat-toolbox 
+requires the following 
+dependencies to be 
+installed: @nomicfoundation
+/hardhat-chai-matchers, @no
+micfoundation/hardhat-ether
+s, @nomicfoundation/hardhat
+-ignition-ethers, @nomicfou
+ndation/hardhat-network-hel
+pers, @nomicfoundation/hard
+hat-verify, 
+@typechain/ethers-v6, 
+@typechain/hardhat, chai, 
+hardhat-gas-reporter, 
+solidity-coverage, 
+typechain.
+Please run: npm install 
+--save-dev "@nomicfoundatio
+n/hardhat-chai-matchers@^2.
+0.0" "@nomicfoundation/hard
+hat-ethers@^3.0.0" "@nomicf
+oundation/hardhat-ignition-
+ethers@^0.15.0" "@nomicfoun
+dation/hardhat-network-help
+ers@^1.0.0" "@nomicfoundati
+on/hardhat-verify@^2.0.0" "
+@typechain/ethers-v6@^0.5.0
+" "@typechain/hardhat@^9.0.
+0" "chai@^4.2.0" "hardhat-g
+as-reporter@^1.0.8" 
+"solidity-coverage@^0.8.1" 
+"typechain@^8.3.0"
+
+For more info go to 
+https://hardhat.org/HH801 
+or run Hardhat with 
+--show-stack-traces
